@@ -9,7 +9,7 @@
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#fcfbf8">
   <title>Privacy Policy — Torah Lock</title>
-  <meta name="description" content="Read how Torah Lock handles on-device data, analytics, subscriptions, and optional advertising measurement.">
+  <meta name="description" content="Read how Torah Lock handles on-device data, analytics, subscriptions, optional advertising measurement, and Rabbi Lev AI chat.">
   <link rel="canonical" href="https://torahlock.app/privacy.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Privacy Policy — Torah Lock">
@@ -64,7 +64,7 @@
   <main id="main">
     <article class="legal-content">
       <h1>Privacy Policy</h1>
-      <p class="legal-date">Effective Date: September 30, 2026</p>
+      <p class="legal-date">Effective Date: November 29, 2026</p>
 
       <p>This Privacy Policy explains how Torah Lock ("we," "our," or "us") collects, uses, and protects information when you use our iOS application. We are committed to transparency and minimizing data collection.</p>
 
@@ -119,6 +119,13 @@
 
       <hr>
 
+      <h3 id="rabbi-lev-ai">f. Rabbi Lev AI Chat</h3>
+      <p>Rabbi Lev is an optional AI chat feature. The app asks for your permission before sending data for live AI. If you decline, you can use the built-in guide without sending your questions to the AI service. This choice is separate from permission for advertising tracking.</p>
+      <p>When you send a live question, the app sends your message, app language, any selected prayer, Tehillim passage, or topic, and a conversation reference or quoted reply if applicable, to Torah Lock’s backend on Google Firebase. The backend sends relevant portions of your message and recent chat context to OpenAI to check for unsafe or out-of-scope content and generate a response. Chat messages may contain personal information you choose to type, including information about your religious beliefs. Please don’t enter information you don’t want processed by these services.</p>
+      <p>To verify access, protect the feature from abuse, and enforce usage limits, we use app verification tokens, Apple purchase proof, and a check of your subscription or trial with RevenueCat. The backend associates conversation records and usage limits with a coded identifier derived from the subscription. Purchase proof and subscription identifiers are not included in the prompts sent to OpenAI. We do not use chat content for advertising or cross-app tracking.</p>
+
+      <hr>
+
       <h2>2. Screen Time / Family Controls Data</h2>
       <p>Torah Lock uses Apple's FamilyControls and ManagedSettings frameworks to temporarily restrict selected apps during the morning enforcement window (5:30 AM – 12:00 PM).</p>
       <ul>
@@ -139,6 +146,7 @@
         <li>Understand general usage patterns to improve the app</li>
         <li>Diagnose bugs, crashes, and performance issues</li>
         <li>Manage subscriptions and purchase status</li>
+        <li>Answer Rabbi Lev questions, provide context for follow-ups, verify access, and keep live chat safe and available</li>
       </ul>
       <p>We also use information for advertising attribution and campaign measurement as described in Section 1e. Optional tracking is controlled through Apple’s App Tracking Transparency permission.</p>
 
@@ -154,6 +162,8 @@
         <li><strong>AppSprint</strong> — attribution and analytics, including technical identifiers, app interactions, and coarse location.</li>
         <li><strong>Postback</strong> — app attribution and subscription measurement.</li>
         <li><strong>Hebcal</strong> — Shabbat and Jewish calendar times. Receives your latitude, longitude, and timezone. Hebcal is a free, open-source service with no authentication required.</li>
+        <li><strong>Google Firebase and Google Cloud</strong> — process live Rabbi Lev requests, verify the app, host recent conversations in Cloud Firestore, and operate usage and security controls. <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</li>
+        <li><strong>OpenAI</strong> — processes Rabbi Lev questions and relevant chat context through its API for safety and relevance checks and to generate answers. <a href="https://developers.openai.com/api/docs/guides/your-data">OpenAI API data controls</a>.</li>
         <li><strong>Apple CoreLocation / CLGeocoder</strong> — reverse geocoding to determine your city name from coordinates. Subject to Apple’s location services privacy practices.</li>
       </ul>
       <p>Each third-party service operates under its own privacy policy. We transmit only the minimum data necessary for each service to function.</p>
@@ -167,9 +177,15 @@
         <li>Streak history is maintained on a rolling 90-day window; older entries are automatically removed.</li>
         <li>Shabbat time data is cached locally for 4–6 weeks and refreshed weekly.</li>
       </ul>
-      <p>We do not maintain a user account system and do not store personal user profiles on our own servers.</p>
+      <p>Torah Lock does not require you to create a separate account. The AI backend stores recent conversation data and technical usage records as described here.</p>
+      <h3>Rabbi Lev retention</h3>
+      <ul>
+        <li><strong>On your device:</strong> Recent Topics stores completed exchanges locally. Removing a topic clears that local copy. It does not immediately delete copies held by our backend or service providers.</li>
+        <li><strong>In Cloud Firestore:</strong> Recent questions, answers, and topic context are available for follow-ups until 24 hours after the most recently saved response. Expired conversations are no longer used for follow-ups; database deletion may take additional time. Separate request and usage records support access checks, prevention of duplicate requests, and enforcement of usage and spending limits. Those records are separate from the conversation expiry.</li>
+        <li><strong>At OpenAI:</strong> We disable standard Responses API storage. This does not disable OpenAI’s separate abuse-monitoring retention. Its default policy allows retention of certain API content for up to 30 days, with exceptions for legal or safety needs. OpenAI does not train on API content by default.</li>
+      </ul>
       <p>Data held by analytics, subscription, and advertising providers is retained according to the applicable service configuration, operational needs, and provider retention policies. Contact us for help with access or deletion requests concerning these providers.</p>
-      <p><strong>Deleting the app will remove all locally stored data from your device.</strong> Deleting the app does not automatically delete data already held by service providers or cancel a subscription. To request deletion of analytics or advertising data, please contact us at the email below.</p>
+      <p><strong>Deleting the app will remove all locally stored data from your device.</strong> Deleting the app does not automatically delete data already held by service providers or cancel a subscription. To request deletion of data we hold, including Rabbi Lev data, please contact us at the email below.</p>
 
       <hr>
 
@@ -200,7 +216,7 @@
         <li>Manage or revoke Family Controls permissions through iOS Settings</li>
         <li>Cancel subscriptions through your Apple ID settings</li>
         <li>Delete the app to remove all locally stored data</li>
-        <li>Request access to or deletion of analytics and advertising data by contacting us</li>
+        <li>Remove a Rabbi Lev topic from Recent Topics to clear its local copy. To request access to or deletion of data we hold, including Rabbi Lev, analytics, or advertising data, contact us.</li>
       </ul>
       <p>If you are located in the European Economic Area (EEA), United Kingdom, or California, you may have additional rights under GDPR or CCPA, including the right to access, correct, delete, or port your data. To exercise these rights, please contact us at the email below.</p>
 
